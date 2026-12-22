@@ -1,4 +1,4 @@
-const CACHE_NAME = 'mapmaster-tp3-v1-1';
+const CACHE_NAME = 'mapmaster-tp3-v1-2';
 const ASSETS = ['./', './index.html', './manifest.json', './icon.svg'];
 
 self.addEventListener('install', (e) => {
