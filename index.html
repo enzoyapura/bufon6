@@ -633,7 +633,7 @@
 
       const total = drawExpected.reduce((a, b) => a + b, 0);
       const mean = total / N;
-      const randMean = 6 / K;
+      const randMean = 36 / K;
       let variance = 0;
       for (let t = 0; t < N; t++) variance += (drawExpected[t] - mean) * (drawExpected[t] - mean);
       variance /= Math.max(1, N - 1);
